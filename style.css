@@ -1,0 +1,110 @@
+h1{
+    text-align: center;
+    color: rgb(61, 61, 230);
+    font-size: 80px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+body{
+    background: linear-gradient(to right, #5fd4ff, #0115ed);
+    text-align: left;
+}
+p{
+    text-align: center;
+    color: rgb(2, 10, 23);
+    font-size: 40px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+ol{
+    font-size: 35px;
+    color: #314bf6;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+ul{
+    font-size: 30px;
+    color: #314bf6;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+a{
+    color: rgb(2, 2, 113);
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+.centrado {
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    margin: 20px 0;
+}
+.centrado ol,
+.centrado ul {
+    text-align: left;
+}
+.derecha {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    margin: 80px ;
+}
+.derecha ol,
+.derecha ul {
+    text-align: left;
+}
+.titulo h1, 
+.titulo img {
+  display: inline-block;
+  vertical-align: middle;
+}
+.titulo{
+    text-align: center;
+}
+.miniado {
+  display: flex;            
+  align-items: flex-start;  
+  gap: 20px;                
+}
+.texto {
+  display: flex;
+  flex-direction: column;
+}
+.miniado ol,
+.miniado ul {
+  margin: 0 0 10px 50px; 
+  padding: 0;
+}
+.sombra{
+    box-shadow: 10px 10px 40px rgba(0, 0, 0, 0.7);
+}
+.centro {
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    margin: 20px 0;
+}
+.rock {
+  display: flex;
+  align-items: center;  
+  gap: 20px;            
+  justify-content: center; 
+}
+
+.rock ol,
+.rock ul {
+  margin: 0;
+  padding: 0;
+}
+
+.sombra {
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.6);
+  border-radius: 10px;
+}
+.calm {
+  display: flex;
+  align-items: center;
+  gap: 20px;            
+  justify-content: center; 
+}
+
+.calm ol,
+.calm ul {
+  margin: 0;
+  padding: 0;
+}
